@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>靈媒阿翰提供外板刻印示意圖產生器</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"><!-- 引用 Bootstrap CSS 檔案 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="styles.css"><!-- 引用自訂 CSS 檔案 -->
+    <style>
+        .result-container {
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="mt-3">外板刻印圖產生器(靈媒阿翰提供)</h1>
+        <small>詳細說明：<a href="https://ahan.tw/how-to-engrave-ancestral-plaques/" target="_blank">祖先牌位外板怎麼刻？堂號、日期格式怎麼寫？</a></small>
+        <hr>
+        <div class="mb-3">
+            <label for="堂號" class="form-label"><i class="fas fa-crown mr-5"></i>堂號</label>
+            <small class="form-text">不知道就留空。</small>
+            <input type="text" class="form-control" id="ancestor-name" value="" placeholder="請輸入堂號">
+        </div>
+        <div class="mb-3">
+            <label for="姓氏" class="form-label"><i class="fas fa-user mr-5"></i>姓氏</label>
+            <small class="form-text">如陳、林、張廖、黃李</small>
+            <input type="text" class="form-control" id="surname" value="" placeholder="請輸入姓氏">
+        </div>
+        <div class="mb-3">
+            <label for="安座月份" class="form-label"><i class="far fa-calendar-alt mr-5"></i>安座月份</label>
+            <small class="form-text">如「民國一一二年六月」或「西元二○二三年六月」或「民國癸卯年荔月」。不知道農曆月份可以查詢<a href="https://ecal.click108.com.tw/" target="_blank" title="查詢農民曆─農民曆/農曆/黃曆｜科技紫微網(電腦版)">這裡</a>。<br>農曆月份別稱：一月端月、二月花月、三月桐月、四月梅月、五月蒲月、六月荔月、七月巧月、八月桂月、九月菊月、十月陽月、十一月葭月、十二月臘月</small>
+            <input type="text" class="form-control" id="register_month" value="" placeholder="請輸入欲安座的農曆年及月份">
+        </div>
+        <button class="btn btn-primary" onclick="generateText()">送出</button>
+        <div class="remark mt-3">
+            送出後，下方自動產生外板刻印示意圖，直接手機拍照或截圖，傳給購買牌位的店家幫忙刻印。
+        </div>
+<hr class="mt-3 mb-4">
+<h3 class="">【牌位外板刻印參考】</h3>
+<h5>請老闆微調以符合購買的款式，感謝！</h5>
+        <div class="result-container mt-3" id="result"></div>
+        <div class="copy mt-2">
+            <small>
+                本外板刻印示意圖由靈媒阿翰提供<br>
+                網站：<a href="https://ahan.tw" target="_blank">www.ahan.tw</a>
+            </small>
+            
+        </div>
+    </div>
+<div class="mt-4"></div>
+    <script src="script.js"></script><!-- 引用 JavaScript 檔案 -->
+</body>
+
+</html>
